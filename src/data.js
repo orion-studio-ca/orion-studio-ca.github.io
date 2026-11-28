@@ -1,5 +1,5 @@
-const versionId = "1.2.1"
-const copyright = "Copyright Faraaz Jan, 2023. All rights reserved."
+const versionId = "1.2.2"
+const copyright = "Copyright Faraaz Jan, 2026. All rights reserved."
 
 const pages = [
     {
@@ -17,6 +17,29 @@ const pages = [
 ]
 
 const gamesList = [
+    {
+        name: "Glimmerdeep",
+        description: "Descend into Glimmerdeep, a 16-bit cozy action roguelike!",
+        full: "Descend into Glimmerdeep, a 16-bit cozy action roguelike! Battle eldritch foes, solve ancient room puzzles, and collect whimsical weapons and relics across 7 procedural floors. Play solo, in 4-player online co-op, or shared-screen local co-op with full controller support.",
+        img: "display_gd.webp",
+        url: "glimmerdeep",
+        platforms: [{
+            num: 0, //steam
+            url: "https://store.steampowered.com/app/1715140"
+        },{
+            num: 5, //itch.io
+            url: "https://faraaz.page/glimmerdeep/"
+        }],
+        screenshots: [
+            "gallery/gd_1.jpg",
+            "gallery/gd_2.jpg",
+            "gallery/gd_3.jpg",
+            "gallery/gd_4.jpg",
+            "gallery/gd_5.jpg",
+            "gallery/gd_6.jpg",
+            "gallery/gd_7.jpg",
+        ]
+    },
     {
         name: "BlastFort",
         description: "A free-to-play multiplayer side-scrolling shooter",
@@ -292,8 +315,8 @@ const socials = [
     {
         name: "Email",
         img: "email.webp",
-        url: "mailto:contact@orionstudio.ca",
-        address: "contact@orionstudio.ca"
+        url: "mailto:orion.studios.games@gmail.com",
+        address: "orion.studios.games@gmail.com"
     },
 ]
 
