@@ -31,7 +31,6 @@ const gamesList = [
             url: "https://faraaz.page/glimmerdeep/"
         }],
         screenshots: [
-            "gallery/gd_1.jpg",
             "gallery/gd_2.jpg",
             "gallery/gd_3.jpg",
             "gallery/gd_4.jpg",
