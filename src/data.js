@@ -333,7 +333,7 @@ const socials = [
 
 const servedMessages = [
     [
-        "Your privacy is important to us. It is Orion Studios Interactive's policy to respect your privacy regarding any information we may collect from you across our website, https://orionstudio.ca, and other sites we own and operate.",
+        "Your privacy is important to us. It is Orion Studios Interactive's policy to respect your privacy regarding any information we may collect from you across our website, https://orion-studio-ca.github.io, and other sites we own and operate.",
         "We only ask for personal information when we truly need it to provide a service to you, or offer some form of monetization, such as purchases, promotions, and advertising. We collect it by fair and lawful means, with your knowledge and consent. We also let you know why we’re collecting it and how it will be used.",
         "We only retain collected information for as long as necessary to provide you with your requested service, at the utmost quality deemed possible. What data we store, with the exception of that which is collected by us on behalf of third parties, we’ll protect within commercially acceptable means to prevent loss and theft, as well as unauthorized access, disclosure, copying, use or modification.",
         "We don’t share any personally identifying information publicly or with third-parties, except when required to by law, under experiences that include or integrate promotions, advertising, or other monetization, and other information which is deemed legitimate interest.",
