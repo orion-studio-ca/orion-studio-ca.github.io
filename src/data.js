@@ -27,6 +27,9 @@ const gamesList = [
             num: 0, //steam
             url: "https://store.steampowered.com/app/1715140"
         },{
+            num: 2, //google play
+            url: "https://play.google.com/store/apps/details?id=com.orion.glimmerdeep"
+        },{
             num: 6, //github
             url: "https://github.com/faqro/glimmerdeep/releases/latest"
         },{
