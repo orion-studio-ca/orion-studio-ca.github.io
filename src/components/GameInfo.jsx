@@ -1,5 +1,6 @@
 import '../App.css'
 import {useParams} from 'react-router-dom'
+import {GitHub} from 'react-feather'
 import data from '../data'
 import Button from './Button'
 import Error from '../Error'
@@ -9,12 +10,23 @@ const ListPlatforms = (props) => {
   const{curGame} = props
 
   return(
-    <div className="justify-left ml-[1rem] mb-[1rem] flex" >
+    <div className="justify-left ml-[1rem] mb-[1rem] flex items-center" >
       {curGame.platforms
         .filter((platform) => curGame.platforms.find(p => p.num === platform.num) === platform)
-        .map((platform, i) =>
-        <a key={i} className="w-[2.5rem] max-w-[12%]" href={platform.url} target="_blank" ><img src={`/storeicons/${data.platformList[platform.num].img}`} className="active:opacity-80 hover:opacity-80 transition-opacity" /></a>
-      )}
+        .map((platform, i) => {
+          const platformInfo = data.platformList[platform.num]
+          if (!platformInfo) return null
+          if (!platformInfo.img && platformInfo.name !== "Github") return null
+          return (
+            <a key={i} className="w-[2.5rem] max-w-[12%]" href={platform.url} target="_blank" >
+              {platformInfo.img ? (
+                <img src={`/storeicons/${platformInfo.img}`} alt={platformInfo.name} className="active:opacity-80 hover:opacity-80 transition-opacity" />
+              ) : (
+                <GitHub className="w-full h-full p-[0.35rem] text-white active:opacity-80 hover:opacity-80 transition-opacity" aria-label={platformInfo.name} />
+              )}
+            </a>
+          )
+        })}
     </div>
   )
 }
@@ -46,7 +58,7 @@ const GameInfo = () => {
             <h3 className="text-white px-[1rem] mb-[1rem] text-2xl sm:text-3xl font-semibold" >Download links</h3>
             {curGame.platforms.filter(platform => (!platform.info)).map((platform, i) => (
               <div key={i}>
-                <h4 className="text-white px-[1rem] text-md font-light sm:text-left text-center" >Get {curGame.name}{platform.info ? ` (${platform.info})` : ""} on {data.platformList[platform.num].dim||data.platformList[platform.num].name}</h4>
+                <h4 className="text-white px-[1rem] text-md font-light sm:text-left text-center" >Get {curGame.name}{platform.edition || platform.info ? ` (${platform.edition || platform.info})` : ""} on {data.platformList[platform.num].dim||data.platformList[platform.num].name}</h4>
                 <Button noCenter={true} link={platform.url} newTab={true} >Download</Button>
               </div>
             ))}

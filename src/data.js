@@ -27,8 +27,12 @@ const gamesList = [
             num: 0, //steam
             url: "https://store.steampowered.com/app/1715140"
         },{
-            num: 5, //itch.io
-            url: "https://faraaz.page/glimmerdeep/"
+            num: 6, //github
+            url: "https://github.com/faqro/glimmerdeep/releases/latest"
+        },{
+            num: 6, //github
+            edition: "Nintendo DS",
+            url: "https://github.com/faqro/glimmerdeep-ds/releases/latest"
         }],
         screenshots: [
             "gallery/gd_2.jpg",
@@ -282,6 +286,11 @@ const platformList = [
         name: "Itch.io",
         img: "itch.webp",
         url: "https://orion-studios.itch.io/"
+    },
+    {
+        name: "Github",
+        hidden: true,
+        url: ""
     },
 ]
 
