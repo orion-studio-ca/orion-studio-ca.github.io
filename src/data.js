@@ -36,6 +36,10 @@ const gamesList = [
             num: 6, //github
             edition: "Nintendo DS",
             url: "https://github.com/faqro/glimmerdeep-ds/releases/latest"
+        },{
+            num: 6, //github
+            edition: "Nintendo 3DS",
+            url: "https://github.com/faqro/glimmerdeep-3ds/releases/latest"
         }],
         screenshots: [
             "gallery/gd_2.jpg",
