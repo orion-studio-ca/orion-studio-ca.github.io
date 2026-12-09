@@ -30,6 +30,9 @@ const gamesList = [
             num: 2, //google play
             url: "https://play.google.com/store/apps/details?id=com.orion.glimmerdeep"
         },{
+            num: 4, //amazon
+            url: "https://www.amazon.com/dp/B0HBQNVH68/"
+        },{
             num: 6, //github
             url: "https://github.com/faqro/glimmerdeep/releases/latest"
         },{
