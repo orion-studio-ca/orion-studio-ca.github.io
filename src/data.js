@@ -33,6 +33,10 @@ const gamesList = [
             num: 4, //amazon
             url: "https://www.amazon.com/dp/B0HBQNVH68/"
         },{
+            num: 3, //xbox
+            edition: "Windows",
+            url: "https://www.microsoft.com/store/productid/9n7hmz3wn4zj"
+        },{
             num: 6, //github
             url: "https://github.com/faqro/glimmerdeep/releases/latest"
         },{
