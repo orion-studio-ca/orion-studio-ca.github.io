@@ -49,6 +49,10 @@ const gamesList = [
             url: "https://github.com/faqro/glimmerdeep-3ds/releases/latest"
         },{
             num: 6, //github
+            edition: "Nintendo Wii U",
+            url: "https://github.com/faqro/glimmerdeep-wiiu/releases/latest"
+        },{
+            num: 6, //github
             edition: "Nintendo Wii",
             url: "https://github.com/faqro/glimmerdeep-wii/releases/latest"
         }],
