@@ -55,6 +55,10 @@ const gamesList = [
             num: 6, //github
             edition: "Nintendo Wii",
             url: "https://github.com/faqro/glimmerdeep-wii/releases/latest"
+        },{
+            num: 6, //github
+            edition: "Playstation Vita",
+            url: "https://github.com/faqro/glimmerdeep-psvita/releases/latest"
         }],
         screenshots: [
             "gallery/gd_2.jpg",
