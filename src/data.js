@@ -59,6 +59,9 @@ const gamesList = [
             num: 6, //github
             edition: "Playstation Vita",
             url: "https://github.com/faqro/glimmerdeep-psvita/releases/latest"
+        },{
+            num: 7, //kaios
+            url: "https://webstore.kaiostech.com/apps?bundle_id=com.orion.glimmerdeep"
         }],
         screenshots: [
             "gallery/gd_2.jpg",
@@ -315,6 +318,13 @@ const platformList = [
     },
     {
         name: "Github",
+        hidden: true,
+        url: ""
+    },
+    {
+        name: "KaiOS",
+        dim: "the KaiOS Appstore",
+        img: "kaios.webp",
         hidden: true,
         url: ""
     },
